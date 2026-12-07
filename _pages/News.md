@@ -154,6 +154,18 @@ author_profile: true
 <ul class="news-timeline">
 
 <li>
+  <span class="news-date">Nov 2026</span>
+  <span class="news-text">
+    Presented a webinar for <strong>SLB’s Eureka Applied Mathematics
+    Special Interest Group</strong> on November 12, 2026. The talk,
+    <em>“Conjugate Heat Transfer and Fluid Flow in Partitioned Porous
+    Cavities: Darcy–Forchheimer Modeling and Finite Element-Based
+    Computations,”</em> concluded with a Q&amp;A with participants
+    from several SLB locations.
+  </span>
+</li>
+
+<li>
   <span class="news-date">Oct 2026</span>
   <span class="news-text">
     Attended the <strong>2026 Annual Meeting
