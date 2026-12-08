@@ -156,13 +156,11 @@ author_profile: true
 <li>
   <span class="news-date">Nov 2026</span>
   <span class="news-text">
-    Presented <em>“Conjugate Heat Transfer and Fluid Flow in Partitioned
-    Porous Cavities: Darcy–Forchheimer Modeling and Finite Element-Based
-    Computations”</em> as an <strong>invited speaker</strong> at a webinar
-    hosted by <strong>SLB’s Eureka Applied Mathematics Special Interest
-    Group</strong> on November 12, 2026.
-    <a href="https://drive.google.com/file/d/15Bt0g9rRa90OykUN_sm2Oh9orFTHxhDi/view?usp=sharing"
-       target="_blank" rel="noopener noreferrer">View thank-you letter</a>
+    Presented <em>“<a href="https://drive.google.com/file/d/15Bt0g9rRa90OykUN_sm2Oh9orFTHxhDi/view?usp=sharing"
+       target="_blank" rel="noopener noreferrer">Conjugate Heat Transfer and Fluid Flow in Partitioned Porous Cavities: Darcy–Forchheimer Modeling and Finite Element-Based Computations</a>”</em>
+    as an <strong>invited speaker</strong> at a webinar hosted by
+    <strong>SLB’s Eureka Applied Mathematics Special Interest Group</strong>
+    on November 12, 2026.
   </span>
 </li>
 
