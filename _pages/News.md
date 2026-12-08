@@ -161,6 +161,8 @@ author_profile: true
     Computations”</em> as an <strong>invited speaker</strong> at a webinar
     hosted by <strong>SLB’s Eureka Applied Mathematics Special Interest
     Group</strong> on November 12, 2026.
+    <a href="https://drive.google.com/file/d/15Bt0g9rRa90OykUN_sm2Oh9orFTHxhDi/view?usp=sharing"
+       target="_blank" rel="noopener noreferrer">View thank-you letter</a>
   </span>
 </li>
 
